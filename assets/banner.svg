@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-label="Boot log: manassesbinga, full-stack developer pleno">
+  <style>
+    text { font-family: "Courier New", Courier, monospace; font-size: 14px; fill: #c0c0c0; white-space: pre; }
+    .ui  { font-family: Arial, Helvetica, sans-serif; font-size: 13px; font-weight: bold; fill: #fff; }
+    .ok  { fill: #55ff55; }
+    .hi  { fill: #ffffff; }
+    .dim { fill: #808080; }
+    .cv  { fill: #000; transform-box: fill-box; transform-origin: right center; animation-duration: 18s; animation-iteration-count: infinite; }
+    .c1 { animation-name: t1; } .c2 { animation-name: t2; } .c3 { animation-name: t3; } .c4 { animation-name: t4; }
+    .c5 { animation-name: t5; } .c6 { animation-name: t6; } .c7 { animation-name: t7; } .c8 { animation-name: t8; }
+    @keyframes t1 { 0%,1.7%{transform:scaleX(1);animation-timing-function:steps(70,end)} 6.7%,94.9%{transform:scaleX(0)} 95%,100%{transform:scaleX(1)} }
+    @keyframes t2 { 0%,8.9%{transform:scaleX(1);animation-timing-function:steps(70,end)} 13.9%,94.9%{transform:scaleX(0)} 95%,100%{transform:scaleX(1)} }
+    @keyframes t3 { 0%,16.1%{transform:scaleX(1);animation-timing-function:steps(70,end)} 21.1%,94.9%{transform:scaleX(0)} 95%,100%{transform:scaleX(1)} }
+    @keyframes t4 { 0%,23.3%{transform:scaleX(1);animation-timing-function:steps(70,end)} 28.3%,94.9%{transform:scaleX(0)} 95%,100%{transform:scaleX(1)} }
+    @keyframes t5 { 0%,30.6%{transform:scaleX(1);animation-timing-function:steps(70,end)} 35.6%,94.9%{transform:scaleX(0)} 95%,100%{transform:scaleX(1)} }
+    @keyframes t6 { 0%,37.8%{transform:scaleX(1);animation-timing-function:steps(70,end)} 42.8%,94.9%{transform:scaleX(0)} 95%,100%{transform:scaleX(1)} }
+    @keyframes t7 { 0%,45%{transform:scaleX(1);animation-timing-function:steps(40,end)} 49%,94.9%{transform:scaleX(0)} 95%,100%{transform:scaleX(1)} }
+    @keyframes t8 { 0%,52%{transform:scaleX(1);animation-timing-function:steps(24,end)} 56%,94.9%{transform:scaleX(0)} 95%,100%{transform:scaleX(1)} }
+    .cur-wrap { animation: show 18s infinite; opacity: 0; }
+    @keyframes show { 0%,56%{opacity:0} 56.1%,94.9%{opacity:1} 95%,100%{opacity:0} }
+    .cur { fill: #c0c0c0; animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 0%{opacity:1} 50%{opacity:0} 100%{opacity:1} }
+    .scan { fill: #000; opacity: .10; }
+    @media (prefers-reduced-motion: reduce) { .cv { animation: none; transform: scaleX(0); } .cur-wrap { animation: none; opacity: 1; } .cur { animation: none; } }
+  </style>
+
+  <defs>
+    <linearGradient id="tb" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#000080"/><stop offset="1" stop-color="#1084d0"/>
+    </linearGradient>
+    <pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" class="scan"/></pattern>
+  </defs>
+
+  <!-- window frame, win95 bevel -->
+  <rect width="900" height="270" fill="#c0c0c0"/>
+  <path d="M0 270V0H900" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M900 0V270H0" fill="none" stroke="#404040" stroke-width="2"/>
+  <rect x="4" y="4" width="892" height="22" fill="url(#tb)"/>
+  <text x="12" y="20" class="ui">xterm - manassesbinga@github: ~</text>
+  <g>
+    <rect x="838" y="7" width="16" height="16" fill="#c0c0c0" stroke="#fff"/><rect x="858" y="7" width="16" height="16" fill="#c0c0c0" stroke="#fff"/><rect x="878" y="7" width="16" height="16" fill="#c0c0c0" stroke="#fff"/>
+    <rect x="842" y="17" width="8" height="2" fill="#000"/><rect x="862" y="11" width="8" height="8" fill="none" stroke="#000" stroke-width="1.5"/>
+    <path d="M882 11l8 8M890 11l-8 8" stroke="#000" stroke-width="1.8"/>
+  </g>
+
+  <!-- terminal -->
+  <rect x="6" y="30" width="888" height="234" fill="#000"/>
+  <path d="M6 264V30H894" fill="none" stroke="#808080" stroke-width="2"/>
+
+  <g>
+    <text x="20" y="56">[    0.000000] Linux version manassesbinga-7y (dev@github) #1 SMP PREEMPT</text>
+    <text x="20" y="80">[    0.000412] Command line: role=fullstack level=pleno experience=7y</text>
+    <text x="20" y="104">[    0.004211] cpu0: <tspan class="hi">Next.js React React-Native TypeScript Node.js Python C#/.NET</tspan></text>
+    <text x="20" y="128">[    0.012044] mem0: <tspan class="hi">PostgreSQL Docker Kubernetes Git</tspan></text>
+    <text x="20" y="152">[    0.031337] sec0: ethical hacking, AWS Solutions Architect Pro, CS50x</text>
+    <text x="20" y="176">[    0.042000] hacker ethic: build to understand, share to grow</text>
+    <text x="860" y="176" text-anchor="end" class="ok">[ OK ]</text>
+    <text x="20" y="206" class="hi">Talk is cheap. Show me the code.</text>
+    <text x="20" y="238" textLength="201.6" lengthAdjust="spacing">manassesbinga@github:~$ </text>
+  </g>
+
+  <!-- typing covers, revealed left to right -->
+  <rect class="cv c1" x="14" y="40" width="872" height="22"/>
+  <rect class="cv c2" x="14" y="64" width="872" height="22"/>
+  <rect class="cv c3" x="14" y="88" width="872" height="22"/>
+  <rect class="cv c4" x="14" y="112" width="872" height="22"/>
+  <rect class="cv c5" x="14" y="136" width="872" height="22"/>
+  <rect class="cv c6" x="14" y="160" width="872" height="22"/>
+  <rect class="cv c7" x="14" y="190" width="872" height="22"/>
+  <rect class="cv c8" x="14" y="222" width="872" height="22"/>
+
+  <g class="cur-wrap"><rect class="cur" x="224" y="225" width="9" height="16"/></g>
+
+  <rect x="6" y="30" width="888" height="234" fill="url(#sl)" pointer-events="none"/>
+</svg>
