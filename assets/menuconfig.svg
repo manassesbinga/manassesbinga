@@ -47,7 +47,7 @@
     <text x="180" y="371"><tspan class="b">[ ]</tspan> Fear of the terminal</text>
   </g>
 
-  <text x="170" y="393" fill="#404040" style="fill:#404040">(7 years, still compiling.)</text>
+  <text x="170" y="393" fill="#404040" style="fill:#404040">(still compiling.)</text>
 
   <!-- buttons -->
   <text x="276" y="414" class="b" xml:space="preserve">&lt;<tspan class="y" style="fill:#0000aa">S</tspan>elect&gt;</text>

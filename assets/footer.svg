@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 64" width="900" height="64" role="img" aria-label="git commit: 7 anos no terminal. ainda aprendendo. sempre construindo.">
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 64" width="900" height="64" role="img" aria-label="git commit: still learning. always building.">
   <style>
     text { font-family: "Courier New", Courier, monospace; font-size: 14px; fill: #c0c0c0; white-space: pre; }
     .g { fill: #55ff55; }
     .cover { fill: #000; transform-box: fill-box; transform-origin: right center; animation: type 9s infinite; }
     @keyframes type {
-      0%,6%     { transform: scaleX(1); animation-timing-function: steps(73,end); }
+      0%,6%     { transform: scaleX(1); animation-timing-function: steps(48,end); }
       55%,96%   { transform: scaleX(0); }
       96.1%,100% { transform: scaleX(1); }
     }
@@ -12,15 +12,15 @@
     @keyframes blink { 0%{opacity:1} 50%{opacity:0} 100%{opacity:1} }
     .follow { animation: follow 9s infinite; }
     @keyframes follow {
-      0%,6%     { transform: translateX(0); animation-timing-function: steps(73,end); }
-      55%,96%   { transform: translateX(613px); }
+      0%,6%     { transform: translateX(0); animation-timing-function: steps(48,end); }
+      55%,96%   { transform: translateX(403px); }
       96.1%,100% { transform: translateX(0); }
     }
-    @media (prefers-reduced-motion: reduce) { .cover { animation: none; transform: scaleX(0); } .follow { animation: none; transform: translateX(613px); } .cursor { animation: none; } }
+    @media (prefers-reduced-motion: reduce) { .cover { animation: none; transform: scaleX(0); } .follow { animation: none; transform: translateX(403px); } .cursor { animation: none; } }
   </style>
   <rect width="900" height="64" fill="#000"/>
   <rect x="1" y="1" width="898" height="62" fill="none" stroke="#808080"/>
-  <text x="20" y="38"><tspan class="g">manassesbinga@github</tspan>:<tspan fill="#5555ff" style="fill:#5555ff">~</tspan>$ git commit -m "7 anos no terminal. ainda aprendendo. sempre construindo."</text>
-  <rect class="cover" x="222" y="20" width="620" height="26"/>
+  <text x="20" y="38"><tspan class="g">manassesbinga@github</tspan>:<tspan fill="#5555ff" style="fill:#5555ff">~</tspan>$ git commit -m "still learning. always building."</text>
+  <rect class="cover" x="222" y="20" width="403" height="26"/>
   <g class="follow"><rect class="cursor" x="222" y="23" width="9" height="19"/></g>
 </svg>

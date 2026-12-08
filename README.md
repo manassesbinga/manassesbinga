@@ -10,7 +10,7 @@ README                                                   Linux-style, 1995 editi
 
 WHAT IS THIS
 ------------
-Dev Full-Stack Pleno. 7 anos no terminal.
+Dev Full-Stack Pleno.
 Construo para entender, partilho para crescer.
 Sem hype, sem framework da semana: código que funciona e que se lê.
 
@@ -36,6 +36,6 @@ S:  Maintained
 
 <div align="center">
 
-<img src="assets/footer.svg" alt="git commit: 7 anos no terminal. ainda aprendendo. sempre construindo." width="900">
+<img src="assets/footer.svg" alt="git commit: still learning. always building." width="900">
 
 </div>
