@@ -1,89 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="Linux terminal: manassesbinga, full-stack developer. Frontend: Next.js, React, React Native, TypeScript, Tailwind. Backend: Node.js, Python, C#/.NET. Infra: Kubernetes, Docker, PostgreSQL, Git. Build to understand, share to grow.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 426" width="900" height="426" role="img" aria-label="Linux terminal showing a binary search in C: O(log n), one billion items in 30 steps. Fundamentals: data structures first, measure before you optimize, simple beats clever.">
   <style>
     text { font-family: "Courier New", Courier, monospace; font-size: 14px; fill: #d0d0d0; white-space: pre; }
     .g { fill: #55ff55; font-weight: bold; }
     .b { fill: #6c8cff; font-weight: bold; }
     .d { fill: #8a8a8a; }
     .h { fill: #ffffff; }
-    .cv { fill: #000; transform-box: fill-box; transform-origin: right center; animation-duration: 18s; animation-iteration-count: infinite; }
+    .kw { fill: #6c8cff; }
+    .fn { fill: #55ffff; }
+    .nm { fill: #ffff55; }
+    .cv { fill: #000; transform-box: fill-box; transform-origin: right center; animation-duration: 21s; animation-iteration-count: infinite; }
     .pc { fill: #000; }
-    @keyframes k1 { 0%,3.333%{transform:scaleX(1);animation-timing-function:steps(6,end)} 5.667%,93.333%{transform:scaleX(0)} 93.389%,100%{transform:scaleX(1)} }
-    @keyframes p1 { 0%,3.333%{opacity:1} 3.333%,93.333%{opacity:0} 93.389%,100%{opacity:1} }
-    .k1{animation-name:k1} .p1{animation-name:p1;animation-duration:18s;animation-iteration-count:infinite;animation-timing-function:steps(1)}
-    @keyframes k2 { 0%,7.611%{transform:scaleX(1);animation-timing-function:steps(36,end)} 10%,93.333%{transform:scaleX(0)} 93.389%,100%{transform:scaleX(1)} }
+    @keyframes k1 { 0%,2.857%{transform:scaleX(1);animation-timing-function:steps(13,end)} 7.19%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
+    @keyframes p1 { 0%,2.857%{opacity:1} 2.857%,94.286%{opacity:0} 94.333%,100%{opacity:1} }
+    .k1{animation-name:k1} .p1{animation-name:p1;animation-duration:21s;animation-iteration-count:infinite;animation-timing-function:steps(1)}
+    @keyframes k2 { 0%,8.857%{transform:scaleX(1);animation-timing-function:steps(35,end)} 10.857%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
     .k2{animation-name:k2}
-    @keyframes k3 { 0%,10.667%{transform:scaleX(1);animation-timing-function:steps(8,end)} 13.778%,93.333%{transform:scaleX(0)} 93.389%,100%{transform:scaleX(1)} }
-    @keyframes p3 { 0%,10.667%{opacity:1} 10.667%,93.333%{opacity:0} 93.389%,100%{opacity:1} }
-    .k3{animation-name:k3} .p3{animation-name:p3;animation-duration:18s;animation-iteration-count:infinite;animation-timing-function:steps(1)}
-    @keyframes k4 { 0%,15.722%{transform:scaleX(1);animation-timing-function:steps(57,end)} 19.5%,93.333%{transform:scaleX(0)} 93.389%,100%{transform:scaleX(1)} }
+    @keyframes k3 { 0%,11.429%{transform:scaleX(1);animation-timing-function:steps(27,end)} 12.952%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
+    .k3{animation-name:k3}
+    @keyframes k4 { 0%,13.524%{transform:scaleX(1);animation-timing-function:steps(22,end)} 14.952%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
     .k4{animation-name:k4}
-    @keyframes k5 { 0%,20.167%{transform:scaleX(1);animation-timing-function:steps(9,end)} 23.667%,93.333%{transform:scaleX(0)} 93.389%,100%{transform:scaleX(1)} }
-    @keyframes p5 { 0%,20.167%{opacity:1} 20.167%,93.333%{opacity:0} 93.389%,100%{opacity:1} }
-    .k5{animation-name:k5} .p5{animation-name:p5;animation-duration:18s;animation-iteration-count:infinite;animation-timing-function:steps(1)}
-    @keyframes k6 { 0%,25.611%{transform:scaleX(1);animation-timing-function:steps(61,end)} 29.667%,93.333%{transform:scaleX(0)} 93.389%,100%{transform:scaleX(1)} }
+    @keyframes k5 { 0%,15.524%{transform:scaleX(1);animation-timing-function:steps(37,end)} 17.619%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
+    .k5{animation-name:k5}
+    @keyframes k6 { 0%,18.19%{transform:scaleX(1);animation-timing-function:steps(36,end)} 20.238%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
     .k6{animation-name:k6}
-    @keyframes k7 { 0%,30.333%{transform:scaleX(1);animation-timing-function:steps(35,end)} 32.667%,93.333%{transform:scaleX(0)} 93.389%,100%{transform:scaleX(1)} }
+    @keyframes k7 { 0%,20.81%{transform:scaleX(1);animation-timing-function:steps(57,end)} 24.048%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
     .k7{animation-name:k7}
-    @keyframes k8 { 0%,33.333%{transform:scaleX(1);animation-timing-function:steps(46,end)} 36.389%,93.333%{transform:scaleX(0)} 93.389%,100%{transform:scaleX(1)} }
+    @keyframes k8 { 0%,24.619%{transform:scaleX(1);animation-timing-function:steps(5,end)} 26.048%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
     .k8{animation-name:k8}
-    @keyframes k9 { 0%,37.056%{transform:scaleX(1);animation-timing-function:steps(9,end)} 40.556%,93.333%{transform:scaleX(0)} 93.389%,100%{transform:scaleX(1)} }
-    @keyframes p9 { 0%,37.056%{opacity:1} 37.056%,93.333%{opacity:0} 93.389%,100%{opacity:1} }
-    .k9{animation-name:k9} .p9{animation-name:p9;animation-duration:18s;animation-iteration-count:infinite;animation-timing-function:steps(1)}
-    @keyframes k10 { 0%,42.5%{transform:scaleX(1);animation-timing-function:steps(34,end)} 44.778%,93.333%{transform:scaleX(0)} 93.389%,100%{transform:scaleX(1)} }
+    @keyframes k9 { 0%,26.619%{transform:scaleX(1);animation-timing-function:steps(14,end)} 28.048%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
+    .k9{animation-name:k9}
+    @keyframes k10 { 0%,28.619%{transform:scaleX(1);animation-timing-function:steps(1,end)} 30.048%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
     .k10{animation-name:k10}
-    @keyframes k11 { 0%,45.444%{transform:scaleX(1);animation-timing-function:steps(11,end)} 49.722%,93.333%{transform:scaleX(0)} 93.389%,100%{transform:scaleX(1)} }
-    @keyframes p11 { 0%,45.444%{opacity:1} 45.444%,93.333%{opacity:0} 93.389%,100%{opacity:1} }
-    .k11{animation-name:k11} .p11{animation-name:p11;animation-duration:18s;animation-iteration-count:infinite;animation-timing-function:steps(1)}
-    @keyframes k12 { 0%,51.667%{transform:scaleX(1);animation-timing-function:steps(42,end)} 54.444%,93.333%{transform:scaleX(0)} 93.389%,100%{transform:scaleX(1)} }
+    @keyframes k11 { 0%,30.619%{transform:scaleX(1);animation-timing-function:steps(41,end)} 44.286%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
+    @keyframes p11 { 0%,30.619%{opacity:1} 30.619%,94.286%{opacity:0} 94.333%,100%{opacity:1} }
+    .k11{animation-name:k11} .p11{animation-name:p11;animation-duration:21s;animation-iteration-count:infinite;animation-timing-function:steps(1)}
+    @keyframes k12 { 0%,45.952%{transform:scaleX(1);animation-timing-function:steps(36,end)} 48%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
     .k12{animation-name:k12}
-    @keyframes k13 { 0%,55.111%{transform:scaleX(1);animation-timing-function:steps(35,end)} 57.444%,93.333%{transform:scaleX(0)} 93.389%,100%{transform:scaleX(1)} }
-    .k13{animation-name:k13}
-    @keyframes pf { 0%,58.111%{opacity:0} 58.111%,93.333%{opacity:1} 93.389%,100%{opacity:0} }
-    .pf { animation: pf 18s infinite; animation-timing-function: steps(1); opacity: 0; }
+    @keyframes k13 { 0%,48.571%{transform:scaleX(1);animation-timing-function:steps(16,end)} 53.905%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
+    @keyframes p13 { 0%,48.571%{opacity:1} 48.571%,94.286%{opacity:0} 94.333%,100%{opacity:1} }
+    .k13{animation-name:k13} .p13{animation-name:p13;animation-duration:21s;animation-iteration-count:infinite;animation-timing-function:steps(1)}
+    @keyframes k14 { 0%,55.571%{transform:scaleX(1);animation-timing-function:steps(43,end)} 58.048%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
+    .k14{animation-name:k14}
+    @keyframes k15 { 0%,58.619%{transform:scaleX(1);animation-timing-function:steps(31,end)} 60.381%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
+    .k15{animation-name:k15}
+    @keyframes k16 { 0%,60.952%{transform:scaleX(1);animation-timing-function:steps(23,end)} 62.381%,94.286%{transform:scaleX(0)} 94.333%,100%{transform:scaleX(1)} }
+    .k16{animation-name:k16}
+    @keyframes pf { 0%,62.952%{opacity:0} 62.952%,94.286%{opacity:1} 94.333%,100%{opacity:0} }
+    .pf { animation: pf 21s infinite; animation-timing-function: steps(1); opacity: 0; }
     .cur { fill: #d0d0d0; animation: blink 1s steps(1) infinite; }
     @keyframes blink { 0%{opacity:1} 50%{opacity:0} 100%{opacity:1} }
     @media (prefers-reduced-motion: reduce) { .cv { animation: none; transform: scaleX(0); } .pc { display: none; } .pf { animation: none; opacity: 1; } .cur { animation: none; } }
   </style>
-  <rect width="900" height="360" rx="6" fill="#000"/>
-  <rect x=".5" y=".5" width="899" height="359" rx="6" fill="none" stroke="#2a2a2a"/>
-  <text x="20" y="40" textLength="201.6" lengthAdjust="spacing"><tspan class="g">manassesbinga@github</tspan>:<tspan class="b">~</tspan>$ </text>
-  <text x="221.6" y="40">whoami</text>
-  <rect class="cv k1" x="220.6" y="25" width="53.4" height="21"/>
+  <rect width="900" height="426" rx="6" fill="#000"/>
+  <rect x=".5" y=".5" width="899" height="425" rx="6" fill="none" stroke="#2a2a2a"/>
+  <text x="20" y="40" textLength="201.6" lengthAdjust="spacing"><tspan class="g">user@linux</tspan>:<tspan class="b">~/code</tspan>$ </text>
+  <text x="221.6" y="40">cat bsearch.c</text>
+  <rect class="cv k1" x="220.6" y="25" width="112.2" height="21"/>
   <rect class="pc p1" x="17" y="25" width="205.6" height="21"/>
-  <text x="20" y="62" xml:space="preserve"><tspan class="d"></tspan><tspan class="h">manassesbinga (full-stack developer)</tspan></text>
-  <rect class="cv k2" x="17" y="47" width="310.4" height="21"/>
-  <text x="20" y="84" textLength="201.6" lengthAdjust="spacing"><tspan class="g">manassesbinga@github</tspan>:<tspan class="b">~</tspan>$ </text>
-  <text x="221.6" y="84">uname -a</text>
-  <rect class="cv k3" x="220.6" y="69" width="70.2" height="21"/>
-  <rect class="pc p3" x="17" y="69" width="205.6" height="21"/>
-  <text x="20" y="106" xml:space="preserve"><tspan class="d"></tspan><tspan class="h">Linux manassesbinga 7.0.0 #1 SMP PREEMPT x86_64 GNU/Linux</tspan></text>
-  <rect class="cv k4" x="17" y="91" width="486.8" height="21"/>
-  <text x="20" y="128" textLength="201.6" lengthAdjust="spacing"><tspan class="g">manassesbinga@github</tspan>:<tspan class="b">~</tspan>$ </text>
-  <text x="221.6" y="128">cat stack</text>
-  <rect class="cv k5" x="220.6" y="113" width="78.6" height="21"/>
-  <rect class="pc p5" x="17" y="113" width="205.6" height="21"/>
-  <text x="20" y="150" xml:space="preserve"><tspan class="d">frontend : </tspan><tspan class="h">Next.js  React  React-Native  TypeScript  Tailwind</tspan></text>
-  <rect class="cv k6" x="17" y="135" width="520.4" height="21"/>
-  <text x="20" y="172" xml:space="preserve"><tspan class="d">backend  : </tspan><tspan class="h">Node.js  Python  C#/.NET</tspan></text>
-  <rect class="cv k7" x="17" y="157" width="302" height="21"/>
-  <text x="20" y="194" xml:space="preserve"><tspan class="d">infra    : </tspan><tspan class="h">Kubernetes  Docker  PostgreSQL  Git</tspan></text>
-  <rect class="cv k8" x="17" y="179" width="394.4" height="21"/>
-  <text x="20" y="216" textLength="201.6" lengthAdjust="spacing"><tspan class="g">manassesbinga@github</tspan>:<tspan class="b">~</tspan>$ </text>
-  <text x="221.6" y="216">cat ethic</text>
-  <rect class="cv k9" x="220.6" y="201" width="78.6" height="21"/>
-  <rect class="pc p9" x="17" y="201" width="205.6" height="21"/>
-  <text x="20" y="238" xml:space="preserve"><tspan class="d"></tspan><tspan class="h">build to understand, share to grow</tspan></text>
-  <rect class="cv k10" x="17" y="223" width="293.6" height="21"/>
-  <text x="20" y="260" textLength="201.6" lengthAdjust="spacing"><tspan class="g">manassesbinga@github</tspan>:<tspan class="b">~</tspan>$ </text>
-  <text x="221.6" y="260">cat contact</text>
-  <rect class="cv k11" x="220.6" y="245" width="95.4" height="21"/>
+  <text x="20" y="62" xml:space="preserve"><tspan class="kw">int</tspan> <tspan class="fn">bsearch</tspan>(<tspan class="kw">int</tspan> *a, <tspan class="kw">int</tspan> n, <tspan class="kw">int</tspan> x) {</text>
+  <rect class="cv k2" x="17" y="47" width="302" height="21"/>
+  <text x="20" y="84" xml:space="preserve">    <tspan class="kw">int</tspan> lo = <tspan class="nm">0</tspan>, hi = n - <tspan class="nm">1</tspan>;</text>
+  <rect class="cv k3" x="17" y="69" width="234.8" height="21"/>
+  <text x="20" y="106" xml:space="preserve">    <tspan class="kw">while</tspan> (lo &lt;= hi) {</text>
+  <rect class="cv k4" x="17" y="91" width="192.8" height="21"/>
+  <text x="20" y="128" xml:space="preserve">        <tspan class="kw">int</tspan> mid = lo + (hi - lo) / <tspan class="nm">2</tspan>;</text>
+  <rect class="cv k5" x="17" y="113" width="318.8" height="21"/>
+  <text x="20" y="150" xml:space="preserve">        <tspan class="kw">if</tspan> (a[mid] == x) <tspan class="kw">return</tspan> mid;</text>
+  <rect class="cv k6" x="17" y="135" width="310.4" height="21"/>
+  <text x="20" y="172" xml:space="preserve">        <tspan class="kw">if</tspan> (a[mid] &lt;  x) lo = mid + <tspan class="nm">1</tspan>; <tspan class="kw">else</tspan> hi = mid - <tspan class="nm">1</tspan>;</text>
+  <rect class="cv k7" x="17" y="157" width="486.8" height="21"/>
+  <text x="20" y="194" xml:space="preserve">    }</text>
+  <rect class="cv k8" x="17" y="179" width="50" height="21"/>
+  <text x="20" y="216" xml:space="preserve">    <tspan class="kw">return</tspan> -<tspan class="nm">1</tspan>;</text>
+  <rect class="cv k9" x="17" y="201" width="125.6" height="21"/>
+  <text x="20" y="238" xml:space="preserve">}</text>
+  <rect class="cv k10" x="17" y="223" width="16.4" height="21"/>
+  <text x="20" y="260" textLength="201.6" lengthAdjust="spacing"><tspan class="g">user@linux</tspan>:<tspan class="b">~/code</tspan>$ </text>
+  <text x="221.6" y="260">gcc -O2 bsearch.c -o bsearch &amp;&amp; ./bsearch</text>
+  <rect class="cv k11" x="220.6" y="245" width="347.4" height="21"/>
   <rect class="pc p11" x="17" y="245" width="205.6" height="21"/>
-  <text x="20" y="282" xml:space="preserve"><tspan class="d">linkedin : </tspan><tspan class="h">linkedin.com/in/manassescahunda</tspan></text>
-  <rect class="cv k12" x="17" y="267" width="360.8" height="21"/>
-  <text x="20" y="304" xml:space="preserve"><tspan class="d">github   : </tspan><tspan class="h">github.com/manassesbinga</tspan></text>
-  <rect class="cv k13" x="17" y="289" width="302" height="21"/>
+  <text x="20" y="282" xml:space="preserve"><tspan class="d">n = 1000000000  </tspan><tspan class="h">steps = 30  O(log n)</tspan></text>
+  <rect class="cv k12" x="17" y="267" width="310.4" height="21"/>
+  <text x="20" y="304" textLength="201.6" lengthAdjust="spacing"><tspan class="g">user@linux</tspan>:<tspan class="b">~/code</tspan>$ </text>
+  <text x="221.6" y="304">cat fundamentals</text>
+  <rect class="cv k13" x="220.6" y="289" width="137.4" height="21"/>
+  <rect class="pc p13" x="17" y="289" width="205.6" height="21"/>
+  <text x="20" y="326" xml:space="preserve"><tspan class="d">1. </tspan><tspan class="h">data structures first. the code follows.</tspan></text>
+  <rect class="cv k14" x="17" y="311" width="369.2" height="21"/>
+  <text x="20" y="348" xml:space="preserve"><tspan class="d">2. </tspan><tspan class="h">measure before you optimize.</tspan></text>
+  <rect class="cv k15" x="17" y="333" width="268.4" height="21"/>
+  <text x="20" y="370" xml:space="preserve"><tspan class="d">3. </tspan><tspan class="h">simple beats clever.</tspan></text>
+  <rect class="cv k16" x="17" y="355" width="201.2" height="21"/>
   <g class="pf">
-    <text x="20" y="326"><tspan class="g">manassesbinga@github</tspan>:<tspan class="b">~</tspan>$ </text>
-    <rect class="cur" x="223.6" y="313" width="9" height="17"/>
+    <text x="20" y="392"><tspan class="g">user@linux</tspan>:<tspan class="b">~/code</tspan>$ </text>
+    <rect class="cur" x="223.6" y="379" width="9" height="17"/>
   </g>
 </svg>
