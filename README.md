@@ -4,7 +4,3 @@
 
 </div>
 
-```
-Construo para entender, partilho para crescer.
-Sem hype, sem framework da semana: código que funciona e que se lê.
-```
